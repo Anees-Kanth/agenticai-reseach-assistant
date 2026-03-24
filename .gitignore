@@ -1,0 +1,14 @@
+# Never push API keys or sensitive files to GitHub
+.env
+
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Log files
+*.log
+
+# Python cache
+__pycache__/
+*.pyc
